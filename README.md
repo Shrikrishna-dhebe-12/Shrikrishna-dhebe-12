@@ -36,13 +36,6 @@ I focus on Python development and backend engineering. I build backend applicati
 </a>
 </p>
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shrikrishna-dhebe-12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrikrishna-dhebe-12&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## Contribution Streak
 
 <p align="center">
