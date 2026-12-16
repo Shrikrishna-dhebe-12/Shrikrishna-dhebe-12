@@ -36,12 +36,6 @@ I focus on Python development and backend engineering. I build backend applicati
 </a>
 </p>
 
-## System Design Workflow
-
-<p align="center">
-  <img src="./assets/system-design-workflow.svg" alt="Animated system design workflow" />
-</p>
-
 ## Contribution Streak
 
 <p align="center">
