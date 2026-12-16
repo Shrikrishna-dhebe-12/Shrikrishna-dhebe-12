@@ -36,11 +36,10 @@ I focus on Python development and backend engineering. I build backend applicati
 </a>
 </p>
 
-## GitHub Stats
+## System Design Workflow
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shrikrishna-dhebe-12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrikrishna-dhebe-12&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./assets/system-design-workflow.svg" alt="Animated system design workflow" />
 </p>
 
 ## Contribution Streak

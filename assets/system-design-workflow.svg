@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Animated system design workflow</title>
+  <desc id="desc">A request moves from client through API gateway, backend service, cache and database.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#238636"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)" stroke="#30363d"/>
+  <text x="600" y="42" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Backend Request Flow</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g id="client">
+      <rect x="55" y="92" width="150" height="74" rx="14" fill="#21262d" stroke="#58a6ff" stroke-width="2"/>
+      <circle cx="130" cy="118" r="13" fill="#58a6ff"/>
+      <text x="130" y="146" fill="#f0f6fc" font-size="17" font-weight="700">Client</text>
+    </g>
+
+    <g id="gateway">
+      <rect x="280" y="92" width="150" height="74" rx="14" fill="#21262d" stroke="#58a6ff" stroke-width="2"/>
+      <path d="M327 124h56M327 134h56M327 144h56" stroke="#58a6ff" stroke-width="5" stroke-linecap="round"/>
+      <text x="355" y="178" fill="#f0f6fc" font-size="17" font-weight="700">API Gateway</text>
+    </g>
+
+    <g id="service">
+      <rect x="505" y="92" width="150" height="74" rx="14" fill="url(#node)" stroke="#79c0ff" stroke-width="2"/>
+      <path d="M555 132l25-22 25 22-25 22z" fill="#fff" opacity=".9"/>
+      <text x="580" y="178" fill="#f0f6fc" font-size="17" font-weight="700">Backend API</text>
+    </g>
+
+    <g id="cache">
+      <rect x="730" y="92" width="150" height="74" rx="14" fill="#21262d" stroke="#3fb950" stroke-width="2"/>
+      <path d="M805 111c22 0 34 8 34 18s-12 18-34 18-34-8-34-18 12-18 34-18zm-34 18c0 10 12 18 34 18s34-8 34-18" fill="none" stroke="#3fb950" stroke-width="4"/>
+      <text x="805" y="178" fill="#f0f6fc" font-size="17" font-weight="700">Cache</text>
+    </g>
+
+    <g id="database">
+      <rect x="955" y="92" width="150" height="74" rx="14" fill="#21262d" stroke="#a371f7" stroke-width="2"/>
+      <ellipse cx="1030" cy="116" rx="28" ry="9" fill="none" stroke="#a371f7" stroke-width="4"/>
+      <path d="M1002 116v24c0 5 13 9 28 9s28-4 28-9v-24" fill="none" stroke="#a371f7" stroke-width="4"/>
+      <text x="1030" y="178" fill="#f0f6fc" font-size="17" font-weight="700">Database</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#6e7681" stroke-width="3" stroke-dasharray="8 8">
+    <path d="M205 129H280"/>
+    <path d="M430 129H505"/>
+    <path d="M655 129H730"/>
+    <path d="M880 129H955"/>
+  </g>
+
+  <circle r="8" fill="#f0883e" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M205 129H280 M430 129H505 M655 129H730 M880 129H955"/>
+  </circle>
+
+  <g fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle">
+    <text x="242" y="118" opacity="0">
+      Request
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;.25" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="467" y="118" opacity="0">
+      Route
+      <animate attributeName="opacity" values="0;1;0" keyTimes=".16;.30;.42" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="692" y="118" opacity="0">
+      Process
+      <animate attributeName="opacity" values="0;1;0" keyTimes=".32;.48;.60" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="917" y="118" opacity="0">
+      Persist
+      <animate attributeName="opacity" values="0;1;0" keyTimes=".50;.68;.82" dur="5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e" text-anchor="middle">
+    <text x="600" y="220">REQUEST</text>
+    <path d="M660 215h150" stroke="#30363d" stroke-width="2"/>
+    <circle cx="830" cy="215" r="5" fill="#f0883e">
+      <animate attributeName="r" values="5;9;5" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="600" y="220" fill="#8b949e">REQUEST</text>
+  </g>
+</svg>
