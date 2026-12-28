@@ -44,4 +44,4 @@ I focus on Python development and backend engineering. I build backend applicati
 
 ## Focus
 
-Python development. Backend engineering. Continuous learning.
+Python development. Backend engineering. Continuous learning keep growing.
