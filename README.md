@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Shrikrishna+Dhebe!;Python+Developer+%7C+Problem+Solver;Always+Learning+%26+Building+New+Things" alt="Typing SVG" />
+</p>
+
 # Shrikrushna Dhebe
 
 ## Python Developer | Python Backend Developer
@@ -36,12 +40,9 @@ I focus on Python development and backend engineering. I build backend applicati
 </a>
 </p>
 
-## Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shrikrishna-dhebe-12&theme=tokyonight&hide_border=true" />
+<p align = "center">
+  <img height="175" src="https://streak-stats.demolab.com?user=Shrikrishna-dhebe-12&theme=tokyonight&hide_border=true&border_radius=12&background=45,0D1117,1A1B27,24283B&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=A9B1D6&dates=565F89&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
 ## Focus
-
 Python development. Backend engineering. Continuous learning keep growing.
