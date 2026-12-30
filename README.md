@@ -39,10 +39,15 @@ I focus on Python development and backend engineering. I build backend applicati
 <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 </p>
-
-<p align = "center">
-  <img height="175" src="https://streak-stats.demolab.com?user=Shrikrishna-dhebe-12&theme=tokyonight&hide_border=true&border_radius=12&background=45,0D1117,1A1B27,24283B&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=A9B1D6&dates=565F89&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+<p align="center">
+  <img height="175"
+    src="https://streak-stats.demolab.com?user=Shrikrishna-dhebe-12&theme=tokyonight&hide_border=true&border_radius=12&background=45,0D1117,1A1B27,24283B&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=A9B1D6&dates=565F89&date_format=M%20j%5B%2C%20Y%5D"
+    alt="GitHub Streak" />
 </p>
+
+<br>
+<br>
+
 
 ## Focus
 Python development. Backend engineering. Continuous learning keep growing.
